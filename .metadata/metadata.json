@@ -1,0 +1,16 @@
+{
+  "name" : "BR Lite: localization",
+  "picture" : "thumbnail.png",
+	"id" : "",
+  "version" : "1",
+  "supported_game_version" : "1.*",
+  "short_description" : "",
+  "tags" : [],
+  "relationships" : [],
+  "game_custom_data" : {
+    "multiplayer_synchronized" : true,
+    "replace_paths" : [
+      "main_menu/localization/english/replace"
+    ]
+  }
+}
